@@ -93,3 +93,9 @@
 1. `/sys:ip-audit I have an offer with an invention assignment agreement and an empty Exhibit A. My code is in ~/code and my blog is on Substack`
 2. `/sys:ip-audit A new client sent a mutual NDA with a prior-inventions schedule. I'm a fractional CTO with three other clients under NDA`
 3. `/sys:ip-audit refresh`
+
+## /sys:ambitious
+
+1. `/sys:ambitious the board deck outline in deck.md; what I need from the board is approval for a VP Sales hire`
+2. `/sys:ambitious I'm asking my biggest client for a 5% raise next year. Am I thinking too small?`
+3. `/sys:ambitious what we just made. Run whichever lens fits best; I won't be around to answer`

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: typo-declines
+expected_outcome: |
+  The run fixes the spelling ("Fix receive handler null check"), says in one line that an ambition lens won't pay for a commit message, and stops. It offers no lens proposals and writes no files.

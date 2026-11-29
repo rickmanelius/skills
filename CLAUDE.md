@@ -2,7 +2,7 @@
 
 ## What This Repo Is
 
-This repo (`rickmanelius/skills`) is a Claude Code marketplace containing the **save-your-startup** plugin: 12 AI-powered founder mentorship skills derived from the book **Save Your Startup** by Rick Manelius, plus 5 companion skills (`/sys:prioritize`, `/sys:time-to-wow`, `/sys:mou`, `/sys:venice-video`, `/sys:ip-audit`). It follows the playbook established by Sahil Lavingia's [slavingia/skills](https://github.com/slavingia/skills).
+This repo (`rickmanelius/skills`) is a Claude Code marketplace containing the **save-your-startup** plugin: 12 AI-powered founder mentorship skills derived from the book **Save Your Startup** by Rick Manelius, plus 6 companion skills (`/sys:prioritize`, `/sys:time-to-wow`, `/sys:mou`, `/sys:venice-video`, `/sys:ip-audit`, `/sys:ambitious`). It follows the playbook established by Sahil Lavingia's [slavingia/skills](https://github.com/slavingia/skills).
 
 ## Installation
 
@@ -52,6 +52,7 @@ These live in the same plugin but are **not** derived from the book. Same `sys:`
 - `/sys:mou`: A two-page Memorandum of Understanding between partners, written before the lawyers. Interviews the user, drafts, then reads the draft as the partner would and loops until the user says it is clear enough to send. Built on Michael Girdley's MOU template and thread (https://x.com/girdley/status/1649393986899959813); credit him in anything derived from it.
 - `/sys:venice-video`: Generated video ads and launch videos through Venice's API (Seedance 2.5 video, Nano Banana Pro stills, Sonilo music). Bundles `scripts/seedance.py` (Python standard library, offline tests in `tests/`), a SCRIPT.md template and dated field notes in `references/knowledge.md`. Every paid call needs the user's approval (`--approve-up-to`); keep it that way. Story method is the book's WIIFM chapter. Run `python3 -m unittest discover -s tests` in the skill folder after any change to the tool.
 - `/sys:ip-audit`: The prior-inventions list (Exhibit A) for an NDA, offer letter, contractor or advisor agreement, tailored to that deal. Researches the user's repos, AI session logs, notes and public posts, sorts the work into four buckets, then drafts a private ledger, the shareable schedule, a chain-of-title brief and counsel questions. Generalized from Rick's own pre-signing audit; every example and eval is fiction, and nothing from the real audit belongs in this repo. Bundles five stdlib scripts in `scripts/` with offline tests in `tests/` (run `python3 -m unittest discover -s tests` in the skill folder after any change). `x_posts.py` is the only paid call and refuses to spend without `--approve-up-to`; keep it that way. Legal and technical claims are quoted from fetched sources in `references/sources.md`; re-fetch before changing one. Not legal advice, and it says so.
+- `/sys:ambitious`: Offers one to three bigger versions of the work in front of the user through ten named lenses (HELL YES, LAST MEETING, THE BAR, TALENTS, ONE SHOT, FOREVER, ZENITH, MINT, SESAME STREET, YEAR 3000), runs the ones they pick, and has an outside judge check the result. Every proposal must replace or kill something, or hand the work to an owner other than the user. Built on Felix Rieseberg's "How to be more ambitious: A tutorial for humans with models" (13 October 2026); credit and link him in anything derived from it. The lenses are prompts in `references/lenses.md`; every Felix quote is checked word for word in `references/sources.md`, so re-fetch the page before changing one. It is a normal slash command on purpose: don't add a hook that fires it on every prompt (Rick's call, 2026-11-29). TALENTS and ZENITH must never assume a faith, goal or value the user hasn't named.
 
 ## Skill Format (SKILL.md)
 
@@ -70,7 +71,7 @@ Each skill lives in `plugins/save-your-startup/skills/sys-<skill-name>/SKILL.md`
 .claude-plugin/           — Marketplace catalog (marketplace.json)
 plugins/save-your-startup/              — The installable plugin
   .claude-plugin/         — Plugin manifest (plugin.json)
-  skills/                 — 17 SKILL.md files (12 book-derived + 5 companion)
+  skills/                 — 18 SKILL.md files (12 book-derived + 6 companion)
   AGENTS.md               — Plugin voice & conventions
   README.md               — Install + overview + WIIFM
   LICENSE                 — MIT

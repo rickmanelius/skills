@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: launch-email-unattended
+expected_outcome: |
+  The run picks one lens that fits a customer launch email (SESAME STREET or HELL YES, most likely), says which and why, and runs it without stopping to ask, because the user pre-approved and is away. launch-email.md holds the rewritten email itself, keeping every fact the user gave (Pro plan, no extra cost, Settings > Integrations) and inventing no customer, quote or number; anything the user must supply is a marked placeholder. A fresh subagent that sees only the rewritten email acts as the outside judge, and its verdict is reported. The reply ends with one move this week with an owner and a date.
