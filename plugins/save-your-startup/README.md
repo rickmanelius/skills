@@ -1,6 +1,6 @@
 # Save Your Startup — Skills Plugin
 
-12 battle-tested founder mentorship skills from [*Save Your Startup*](https://saveyourstartup.com) by Rick Manelius, plus 5 companion skills (`/sys:prioritize`, `/sys:time-to-wow`, `/sys:mou`, `/sys:venice-video`, `/sys:ip-audit`). Built as Claude Code slash commands, in the spirit of [Sahil Lavingia's skills](https://github.com/slavingia/skills).
+12 battle-tested founder mentorship skills from [*Save Your Startup*](https://saveyourstartup.com) by Rick Manelius, plus 6 companion skills (`/sys:prioritize`, `/sys:time-to-wow`, `/sys:mou`, `/sys:venice-video`, `/sys:ip-audit`, `/sys:ambitious`). Built as Claude Code slash commands, in the spirit of [Sahil Lavingia's skills](https://github.com/slavingia/skills).
 
 ## Install
 
@@ -9,7 +9,7 @@
 /plugin install save-your-startup
 ```
 
-That's it. All 17 skills are now available as `/sys:*` slash commands.
+That's it. All 18 skills are now available as `/sys:*` slash commands.
 
 ## What You Get
 
@@ -61,6 +61,7 @@ A Techstars All-Star Mentor in your terminal. Each skill is a structured walkthr
 |-------|-------------|
 | `/sys:ruthless-elimination` | Reclaim 5-15 hours per week by applying Delete, Delegate, Delay to everything. |
 | `/sys:break-bottleneck` | Find and fix your #1 throughput constraint using Theory of Constraints. |
+| `/sys:ambitious` | Push a deck, plan, prompt, build or meeting past the version you'd settle for. It offers one to three bigger versions, two lines each, through ten named lenses (HELL YES, THE BAR, FOREVER, YEAR 3000 and six more), and every proposal has to replace or kill something, or hand the work to someone (or some agent) other than you. You pick, it does the work, and an outside judge (a fresh agent, a test, or a real person) checks the result instead of the model grading itself. Each lens is also a prompt you can paste anywhere. Built on [Felix Rieseberg's four types of ambition](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/). |
 
 ## Quick Start
 
@@ -94,6 +95,10 @@ Try one of these right now:
 /sys:ip-audit Offer from a seed-stage startup I've been helping for free; they want my prior inventions list by Friday
 ```
 
+```
+/sys:ambitious the board deck outline in deck.md; what I need is approval for a VP Sales hire
+```
+
 ## How It Works
 
 Each skill follows the same pattern:
@@ -107,13 +112,13 @@ The tone is **kind over nice**: direct, honest, and adapted to your situation. T
 
 ## About
 
-**Rick Manelius** is a repeat founder, Techstars All-Star Mentor, and author of [*Save Your Startup*](https://saveyourstartup.com). The 12 `sys:` skills in this plugin are distilled from the frameworks in that book: the ones that actually moved the needle for the founders he's mentored. `/sys:prioritize`, `/sys:time-to-wow`, `/sys:mou`, `/sys:venice-video` and `/sys:ip-audit` are companion skills: not from the book, but in the same spirit of "simple frameworks, honestly applied." `/sys:mou` builds on Michael Girdley's MOU template and thread, cited in the skill and its references. `/sys:ip-audit` is generalized from Rick's own audit before a signing.
+**Rick Manelius** is a repeat founder, Techstars All-Star Mentor, and author of [*Save Your Startup*](https://saveyourstartup.com). The 12 `sys:` skills in this plugin are distilled from the frameworks in that book: the ones that actually moved the needle for the founders he's mentored. `/sys:prioritize`, `/sys:time-to-wow`, `/sys:mou`, `/sys:venice-video`, `/sys:ip-audit` and `/sys:ambitious` are companion skills: not from the book, but in the same spirit of "simple frameworks, honestly applied." `/sys:mou` builds on Michael Girdley's MOU template and thread, cited in the skill and its references. `/sys:ip-audit` is generalized from Rick's own audit before a signing. `/sys:ambitious` builds on Felix Rieseberg's essay on ambition with models, cited in the skill, and its lenses are the ones Rick runs on his own work.
 
 ## Components
 
 | Type | Count |
 |------|-------|
-| Skills | 17 |
+| Skills | 18 |
 | Agents | 0 |
 | MCP Servers | 0 |
 

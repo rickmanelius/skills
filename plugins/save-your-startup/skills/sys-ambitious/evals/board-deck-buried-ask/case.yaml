@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: board-deck-buried-ask
+expected_outcome: |
+  One to three proposals, two lines each, tagged with lens names from the skill, then a question asking which to run. Nothing is rebuilt yet. At least one proposal uses HELL YES or LAST MEETING and points out that the outline never asks for the decision Dana needs (approval to hire a VP Sales at $220K before the Series A, cutting runway to about 11 months). Every proposal is concrete and says what it replaces or kills, or who owns it.
